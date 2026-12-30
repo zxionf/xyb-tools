@@ -1,0 +1,26 @@
+{
+  "name": "xyb-short-term-projects",
+  "version": "1.0.0",
+  "description": "校友邦短学期实践项目抓取与推荐（扫码登录 + 请求签名 + 项目数据抓取/筛选）",
+  "main": "qrlogin.js",
+  "scripts": {
+    "login": "node qrlogin.js",
+    "plans": "node fetch_plans.js",
+    "projects": "node fetch_projects_pages.js",
+    "analyze": "node analyze.js",
+    "major": "node major_list.js",
+    "major:10": "node major_list.js 10",
+    "major:15": "node major_list.js 15"
+  },
+  "keywords": [
+    "xybsyw",
+    "校友邦",
+    "短学期",
+    "crawler"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+session.json
+*.log
+*.pid
+*.har
+*.tmp
+.DS_Store
+data/
